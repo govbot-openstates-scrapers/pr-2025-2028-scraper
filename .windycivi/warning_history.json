@@ -86,5 +86,16 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-16": {
+    "warning_count": 2,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "01:00:03 WARNING openstates: Skipping vote on P. del S. 1173 y 1183",
+      "01:00:21 WARNING openstates: Skipping vote on Otro Plan de Mitigación, Adaptación y Resiliencia al Cambio Climático"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
