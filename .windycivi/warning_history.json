@@ -241,5 +241,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-30": {
+    "warning_count": 15,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "12:29:22 WARNING openstates: Skipping vote on Otro Plan de Mitigación, Adaptación y Resiliencia al Cambio Climático",
+      "12:29:54 WARNING openstates: Skipping vote on Nombramiento Lic. Olga Birriel Cardona",
+      "12:30:14 WARNING openstates: Skipping vote on Otro Méndez Núñez y Matos García vs Carlos Acosta Querella 2025-003 y 004"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
